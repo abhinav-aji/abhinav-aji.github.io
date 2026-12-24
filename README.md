@@ -173,7 +173,7 @@ The website is deployed from the repository's `main` branch.
 
 **LinkedIn:** www\.linkedin.com/in/abhinav-aji26
 
-**GitHub:** `https://github.com/YOUR-USERNAME`
+**GitHub:** https://github.com/abhinav-aji/abhinav-aji.github.io.git
 
 ## 📄 Resume
 
