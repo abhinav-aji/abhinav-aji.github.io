@@ -4,14 +4,12 @@ Welcome to my personal portfolio repository.
 
 I am **Abhinav Aji**, a BCA Honours undergraduate at **Nirmala College Muvattupuzha (Autonomous)**, interested in software development, cloud technologies, DevOps, cybersecurity, and practical technology solutions.
 
-This repository contains the source code for my personal portfolio website, which presents my academic background, technical skills, internship experience, certifications, projects, and career interests.
+This repository contains the source code for my personal portfolio website, presenting my academic background, technical skills, internship experience, certifications, projects, and career interests.
 
 ## 🌐 Portfolio
 
-**Live Website:**
-`https://YOUR-USERNAME.github.io`
-
-> Replace `YOUR-USERNAME` with your actual GitHub username after GitHub Pages is enabled.
+**Live Website:**  
+https://abhinav-aji.github.io/
 
 ## 👨‍💻 About Me
 
@@ -149,41 +147,51 @@ I am particularly interested in learning through practical projects and real-wor
 
 ## 📂 Repository Structure
 
+The portfolio is currently maintained as a lightweight static website with the following structure:
+
 ```text
 .
 ├── index.html
-├── assets/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   └── icons/
-├── Abhinav_Aji_CV.pdf
+├── Abhinav_Aji_Resume.pdf
 └── README.md
 ```
 
+### File Description
+
+| File | Purpose |
+|---|---|
+| `index.html` | Main portfolio website |
+| `Abhinav_Aji_Resume.pdf` | Resume available through the portfolio |
+| `README.md` | Repository documentation |
+
 ## 🌐 Deployment
 
-This portfolio is designed as a static website and is hosted using **GitHub Pages**.
+This portfolio is a static website hosted using **GitHub Pages**.
 
-The website is deployed from the repository's `main` branch.
+The website is deployed from the repository's `main` branch using the root directory as the publishing source.
+
+**Live deployment:**  
+https://abhinav-aji.github.io/
 
 ## 📫 Contact
 
-**Email:** ajiabhinav43\@gmail.com
+**Email:** ajiabhinav43@gmail.com
 
-**LinkedIn:** www\.linkedin.com/in/abhinav-aji26
+**LinkedIn:** https://www.linkedin.com/in/abhinav-aji26
 
-**GitHub:** https://github.com/abhinav-aji/abhinav-aji.github.io.git
+**GitHub:** https://github.com/abhinav-aji
 
 ## 📄 Resume
 
-My resume is available through the portfolio website.
+My resume is available through the portfolio website and is also included in this repository as:
+
+`Abhinav_Aji_Resume.pdf`
 
 ## ⭐ Repository
 
-If you find this portfolio useful or interesting, feel free to explore the repository and projects.
+Feel free to explore the repository and portfolio to learn more about my academic background, projects, technical interests, and development journey.
 
 ---
 
-**Abhinav Aji**
+**Abhinav Aji**  
 BCA Honours Undergraduate | Software Development | Cloud | DevOps | Cybersecurity
